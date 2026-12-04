@@ -42,6 +42,7 @@
 
 <!-- REPOS:START -->
 - [**loghound**](https://github.com/GrantonM/loghound) — AI-powered log diagnostics engine that analyzes server logs, stack traces, and infrastructure failures to identify root causes and recommend fixes. `TypeScript` ⭐ 14
+- [**GRANTON-ui**](https://github.com/GrantonM/GRANTON-ui) — No description. `Python` ⭐ 2
 <!-- REPOS:END -->
 
 <br>
