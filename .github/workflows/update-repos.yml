@@ -71,4 +71,5 @@ jobs:
           git diff --quiet && exit 0
           git add README.md
           git commit -m "docs: auto-update featured repos"
+          git pull --rebase
           git push
