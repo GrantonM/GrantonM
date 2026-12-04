@@ -2,14 +2,17 @@
 
 on:
   schedule:
-    - cron: '0 3 * * *' # Runs daily at 03:00 UTC
+    - cron: '15 * * * *' # Sync hourly so today's contributions stay live
   workflow_dispatch:
+  push:
+    branches: [main]
 
 permissions:
   contents: write
 
 jobs:
   refresh:
+    if: github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
