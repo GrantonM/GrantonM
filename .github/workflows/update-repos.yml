@@ -23,15 +23,16 @@ jobs:
           script: |
             const fs = require('fs');
 
+            const owner = context.repo.owner;
             const repos = await github.rest.repos.listForUser({
-              username: 'GRANTON-ui',
+              username: owner,
               type: 'public',
               sort: 'updated',
               per_page: 100,
             });
 
             const filtered = repos.data
-              .filter(r => r.name !== 'GRANTON-ui' && !r.fork)
+              .filter(r => r.name !== owner && !r.fork)
               .sort((a, b) => b.stargazers_count - a.stargazers_count);
 
             const lines = filtered.map(r => {
@@ -65,7 +66,7 @@ jobs:
 
       - name: Commit and push if changed
         run: |
-          git config user.name "GRANTON-ui"
+          git config user.name "${{ github.repository_owner }}"
           git config user.email "grantonmokua@gmail.com"
           git diff --quiet && exit 0
           git add README.md

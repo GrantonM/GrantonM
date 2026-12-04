@@ -19,6 +19,8 @@ jobs:
       - name: Install dependencies
         run: pip install -r scripts/requirements.txt
       - name: Fetch latest contributions
+        env:
+          GH_PROFILE_USER: ${{ github.repository_owner }}
         run: python scripts/fetch_contributions.py
       - name: Render contribution heatmap
         run: python scripts/render_heatmap_svg.py

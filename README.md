@@ -34,14 +34,14 @@
 </p>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-granton.dev-0d1117?style=for-the-badge&logo=vercel&logoColor=white)](mailto:grantonmokua@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-GRANTON--ui-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GRANTON-ui)
+[![GitHub](https://img.shields.io/badge/GitHub-GrantonM-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/GrantonM)
 [![Email](https://img.shields.io/badge/Contact-grantonmokua%40gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:grantonmokua@gmail.com)
 
 <br>
 <br>
 
 <!-- REPOS:START -->
-- [**loghound**](https://github.com/GRANTON-ui/loghound) — AI-powered log diagnostics engine that analyzes server logs, stack traces, and infrastructure failures to identify root causes and recommend fixes. `TypeScript` ⭐ 14
+- [**loghound**](https://github.com/GrantonM/loghound) — AI-powered log diagnostics engine that analyzes server logs, stack traces, and infrastructure failures to identify root causes and recommend fixes. `TypeScript` ⭐ 14
 <!-- REPOS:END -->
 
 <br>
