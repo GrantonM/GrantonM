@@ -1,17 +1,17 @@
 {
   "username": "GrantonM",
-  "generated_at": "2026-12-12T22:00:40Z",
+  "generated_at": "2026-12-13T09:39:24Z",
   "range": {
-    "start": "2025-12-07",
-    "end": "2026-12-12"
+    "start": "2025-12-14",
+    "end": "2026-12-13"
   },
-  "total_contributions": 803,
-  "active_days": 210,
+  "total_contributions": 794,
+  "active_days": 208,
   "avg_per_active_day": 3.8,
   "current_streak": {
-    "length": 1,
-    "start": "2026-12-11",
-    "end": "2026-12-11"
+    "length": 0,
+    "start": null,
+    "end": null
   },
   "longest_streak": {
     "length": 31,
@@ -25,7 +25,7 @@
   "monthly": [
     {
       "month": "2025-12",
-      "total": 25
+      "total": 16
     },
     {
       "month": "2026-01",
@@ -77,41 +77,6 @@
     }
   ],
   "days": [
-    {
-      "date": "2025-12-07",
-      "count": 7,
-      "level": 1
-    },
-    {
-      "date": "2025-12-08",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-09",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-10",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-11",
-      "count": 2,
-      "level": 1
-    },
-    {
-      "date": "2025-12-12",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-13",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-14",
       "count": 0,
@@ -1929,6 +1894,11 @@
     },
     {
       "date": "2026-12-12",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-13",
       "count": 0,
       "level": 0
     }
